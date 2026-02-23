@@ -1,0 +1,32 @@
+#camada1{
+            position: absolute;/*componente absoluto que ta sobreposto a pagina*/
+            width: 150px;
+            height: 100px;
+            background-color: blue;
+            border: 5px solid #edabab;
+            text-align: center;
+            top: 200px;
+            left: 200px;
+            z-index:2;
+        }
+         #camada2{
+            position: absolute;/*componente absoluto que ta sobreposto a pagina*/
+            width: 150px;
+            height: 100px;
+            background-color: rgb(67, 230, 143);
+            border: 5px solid #edabab;
+            text-align: center;
+            top: 250px;/*posiçao a partir  do topo da pagina*/
+            left: 250px;/* posiçao a partir da esquerda da pagina*/
+            z-index:3;
+         }  
+         #camada3{
+            position: absolute;/*componente absoluto que ta sobreposto a pagina*/
+            top: 300px;/*posiçao a partir  do topo da pagina*/
+            left: 300px;/* posiçao a partir da esquerda da pagina*/
+            z-index:3;
+         }
+         #camada3 img{
+            width: 480px;
+            height: 350px;
+         }
